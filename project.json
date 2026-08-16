@@ -1,0 +1,17 @@
+{
+  "number": 350,
+  "name": "terraform-storage-scorecard",
+  "title": "Terraform Storage Scorecard",
+  "niche": "reviewable object storage infrastructure",
+  "target_user": "cloud architects",
+  "primary_skill": "Terraform",
+  "secondary_skills": "Scorecard, validation, documentation, privacy-aware sample data",
+  "stack": "devops",
+  "kind": "devops",
+  "workflow": "combine evidence into an explainable readiness or health score for reviewable object storage infrastructure.",
+  "input_data": "metric records",
+  "expected_output": "scorecard with component breakdown",
+  "uniqueness": "Domain terraform-storage addresses reviewable object storage infrastructure; workflow scorecard uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 35,
+  "workflow_index": 10
+}
